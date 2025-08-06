@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mark Justine Diokno | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header>
+    <img src="images/profile.jpg" alt="Mark Justine" class="profile-pic" />
+    <h1>Mark Justine Diokno</h1>
+    <p>Web Developer | Designer | Tech Enthusiast</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I’m Mark Justine Diokno, an Information Technology student with a strong passion for building intuitive and dynamic applications — both for the web and mobile devices. I'm always eager to expand my skills and knowledge in software development, UI/UX design, and modern frameworks.
+      </p>
+      <p>
+        My goal is to create digital solutions that are not only functional but also meaningful and accessible. Whether it's a personal website, a mobile app, or an interactive learning tool, I enjoy the challenge of turning ideas into real, usable technology.
+      </p>
+      <p>
+        I’m currently exploring front-end technologies like HTML, CSS, JavaScript, and Flutter for cross-platform app development. I also enjoy version control with Git and using GitHub to manage and showcase my projects.
+      </p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter-btn" data-filter="mobile" aria-pressed="false">Mobile Apps</button>
+        <button class="filter-btn" data-filter="web" aria-pressed="false">Web Apps</button>
+      </div>
+
+      <div class="project-grid">
+        <div class="project-card" data-category="mobile">
+          <img src="images/icon.png" alt="AniMovie">
+          <h3>AniMovie</h3>
+          <p>AniMovie is a sleek and user-friendly anime video player app designed for mobile devices. It supports resume playback, gesture controls (like swipe to seek and volume/brightness drag), and maintains watch history with custom episode tracking. Users can easily stream or load local files with a smooth and responsive interface. The app also supports dark mode and offers fullscreen toggle via gestures for immersive viewing.</p>
+        </div>
+
+        <div class="project-card" data-category="mobile">
+          <img src="images/logo.jpg" alt="Periodic Quest">
+          <h3>Periodic Quest (Mobile)</h3>
+          <p>Periodic Quest is an educational mobile game that helps learners master the periodic table through interactive drag-and-drop activities, quizzes, and matching challenges. It features level progression, score tracking, and achievements that reward learning. Designed with students in mind, it blends gameplay and chemistry in a fun and engaging way. The game runs offline and includes colorful, intuitive UI elements for easy navigation.</p>
+        </div>
+
+        <div class="project-card" data-category="web">
+          <img src="assets/images/periodicquest-web.png" alt="Periodic Quest Web">
+          <h3>Periodic Quest (Web)</h3>
+          <p>This is the web-based version of Periodic Quest, playable on any modern browser. It offers the same interactive chemistry games as the mobile version, including drag-and-drop modes, quizzes, and element matching. Optimized for desktops and tablets, it features keyboard and mouse controls with responsive layout for various screen sizes. The web app ensures accessibility for learners who prefer browser-based experiences over mobile platforms.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills-list">
+        <li><i class="devicon-html5-plain colored"></i> HTML5</li>
+        <li><i class="devicon-css3-plain colored"></i> CSS3</li>
+        <li><i class="devicon-javascript-plain colored"></i> JavaScript</li>
+        <li><i class="devicon-flutter-plain colored"></i> Flutter</li>
+        <li><i class="devicon-dart-plain colored"></i> Dart</li>
+        <li><i class="devicon-git-plain colored"></i> Git</li>
+        <li><i class="devicon-github-original"></i> GitHub</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: dioknomarkjustinej28@gmail.com</p>
+      <p>GitHub: <a href="https://github.com/MarkJustine28" target="_blank">MarkJustine28</a></p>
+      <p>
+        <a href="resume.pdf" download class="resume-button">📄 Download Resume</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Mark Justine Diokno. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
